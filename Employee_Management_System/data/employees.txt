@@ -1,0 +1,7 @@
+Regular|E101|Arun Kumar|IT|Developer|30000.0|5000.0|2000.0|0.0
+Manager|E102|Meena S|HR|HR Manager|45000.0|8000.0|3000.0|10000.0
+Regular|E103|Ravi P|Accounts|Accountant|25000.0|3000.0|1500.0|0.0
+Regular|101|Arun|Python Development|Python Developer|20000.0|3000.0|1000.0|0.0
+Regular|1|Hari|python|developer|25000.0|1000.0|1000.0|0.0
+Regular|107|3|python|accociate|25000.0|3000.0|6000.0|0.0
+Regular|108|hari|python|Associat|20000.0|1000.0|1800.0|0.0

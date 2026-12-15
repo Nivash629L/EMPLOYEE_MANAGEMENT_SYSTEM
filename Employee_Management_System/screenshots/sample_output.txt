@@ -1,0 +1,196 @@
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID: Enter Name: Enter Department: Enter Designation: Enter Basic Salary: Enter Allowance: Enter Deductions: Type - 1.Regular  2.Manager : 
+  Employee E101 added successfully.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID: Enter Name: Enter Department: Enter Designation: Enter Basic Salary:   Please enter a valid number.
+Enter Basic Salary:   Amount cannot be negative (got -5.0).
+Enter Basic Salary: Enter Allowance: Enter Deductions: Type - 1.Regular  2.Manager : Enter Manager Bonus: 
+  Employee E102 added successfully.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID: 
+  Error: Employee ID 'E101' already exists.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): ==============================================================================
+ID      Name                Department    Designation       Type     Net Salary
+==============================================================================
+E101    Arun Kumar          IT            Developer         Regular   33,000.00
+E102    Meena S             HR            HR Manager        Manager   60,000.00
+==============================================================================
+Total employees: 2
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID to search: 
+------------------------------------------------------------------------------
+ID          : E101
+Name        : Arun Kumar
+Type        : Regular
+Department  : IT
+Designation : Developer
+Basic Salary: 30,000.00
+Allowance   : 5,000.00
+Deductions  : 2,000.00
+------------------------------------------------------------------------------
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID to update: 
+Current details:
+ID          : E101
+Name        : Arun Kumar
+Type        : Regular
+Department  : IT
+Designation : Developer
+Basic Salary: 30,000.00
+Allowance   : 5,000.00
+Deductions  : 2,000.00
+
+(Press Enter to keep the current value)
+Name [Arun Kumar]: Department [IT]: Designation [Developer]: Basic Salary [30000.0]: Allowance [5000.0]: Deductions [2000.0]: 
+  Employee E101 updated successfully.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID: 
+------------------------------------------------------------------------------
+  Salary Slip - Meena S (E102)
+------------------------------------------------------------------------------
+  Basic Salary :    45,000.00
+  Allowance    :     8,000.00
+  Bonus        :    10,000.00
+  Deductions   :     3,000.00
+..............................................................................
+  NET SALARY   :    60,000.00
+------------------------------------------------------------------------------
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID to search: 
+  Error: No employee found with ID 'E999'.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): Enter Employee ID to delete: Delete Arun K? (y/n): 
+  Employee E101 deleted successfully.
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): ==============================================================================
+ID      Name                Department    Designation       Type     Net Salary
+==============================================================================
+E102    Meena S             HR            HR Manager        Manager   60,000.00
+==============================================================================
+Total employees: 1
+
+========================================
+        EMPLOYEE MANAGEMENT SYSTEM
+========================================
+  1. Add New Employee
+  2. View All Employees
+  3. Search Employee by ID
+  4. Update Employee Details
+  5. Delete Employee
+  6. Calculate Net Salary
+  7. Exit
+========================================
+Enter your choice (1-7): 
+Operations completed this session: 8
+Thank you for using the Employee Management System. Goodbye!
